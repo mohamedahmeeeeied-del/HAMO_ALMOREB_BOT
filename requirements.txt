@@ -4,3 +4,4 @@ cloudscraper
 beautifulsoup4
 phonenumbers
 python-dotenv
+pycountry
