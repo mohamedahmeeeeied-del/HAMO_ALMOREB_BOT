@@ -1,6 +1,6 @@
-python-telegram-bot
-pycountry
+pyTelegramBotAPI
 requests
-pytz
+cloudscraper
+beautifulsoup4
+phonenumbers
 python-dotenv
-aiohttp
