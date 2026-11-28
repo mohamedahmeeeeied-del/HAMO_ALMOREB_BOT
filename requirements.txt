@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+cloudscraper
+phonenumbers
+beautifulsoup4
+requests
+python-dotenv
